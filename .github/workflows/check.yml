@@ -8,7 +8,7 @@ jobs:
   data:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - name: JSON is valid and complete
         run: |
           python3 - <<'EOF'
